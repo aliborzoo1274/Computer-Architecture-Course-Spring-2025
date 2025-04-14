@@ -1,0 +1,204 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/modeltech64_2020.4/examples
+T_opt
+!s110 1744631598
+VGekRaR=@1HSRcHfWo665S3
+04 6 4 work top_tb fast 0
+=1-b888e3b94e9b-67fcf72e-204-1c78
+o-quiet -auto_acc_if_foreign -work CA1 +acc
+Z0 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+vcontroller
+Z1 !s110 1744631574
+!i10b 1
+!s100 e;1HP2GznJbR]0PKfhcH<0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Igcn_P1=JkiWD90153O:LM2
+Z3 dE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1
+w1744392099
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v
+!i122 0
+L0 1 122
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z6 !s108 1744631574.000000
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v|
+!i113 0
+Z7 o-work CA1 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R0
+vdata_tb
+R1
+!i10b 1
+!s100 d<QjSNkNOelBHCTVhz2700
+R2
+IO?Uz@`2M^dBhdCSbTI8FD0
+R3
+w1744402420
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/data_tb.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/data_tb.v
+!i122 1
+L0 3 83
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/data_tb.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/data_tb.v|
+!i113 0
+R7
+R0
+vdatapath
+Z8 !s110 1744631575
+!i10b 1
+!s100 <<MmVK=WSZX2abY2YE=380
+R2
+IM2nX>b`eR8UCm9aQah=bj1
+R3
+w1744393162
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v
+!i122 2
+L0 1 181
+R4
+R5
+r1
+!s85 0
+31
+Z9 !s108 1744631575.000000
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v|
+!i113 0
+R7
+R0
+vintelligent_rat
+R8
+!i10b 1
+!s100 LC7i[GA1na7DI9NQY4dLE3
+R2
+Il;MP:YS:EE3`clNeh=jM00
+R3
+w1744390308
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v
+!i122 3
+L0 1 72
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v|
+!i113 0
+R7
+R0
+vmaze_memory
+R8
+!i10b 1
+!s100 l9;na0^gPZ8e_goVb4Cm=2
+R2
+I2Am[E7ceS?G47jkTKmXmh1
+R3
+w1744292674
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v
+!i122 4
+L0 1 28
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v|
+!i113 0
+R7
+R0
+vrat_tb
+R8
+!i10b 1
+!s100 `EHalD0fFWFGOlhDQnZ>Q3
+R2
+I;h^ZWFUThJAfGkX=8RR1o0
+R3
+w1744402465
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/rat_tb.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/rat_tb.v
+!i122 5
+L0 3 52
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/rat_tb.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/rat_tb.v|
+!i113 0
+R7
+R0
+vtop_module
+R8
+!i10b 1
+!s100 =9QCBWNDzLZU`iWLd17ce3
+R2
+IO[Q7o?X?EMkfl9R5?6J?]0
+R3
+w1744390313
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v
+!i122 6
+L0 1 40
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v|
+!i113 0
+R7
+R0
+vtop_tb
+R8
+!i10b 1
+!s100 XRT9M]Cfa@>6WPic64nS21
+R2
+IPK3AhbUzS^88OMBl@o9Kl1
+R3
+w1744402557
+8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v
+FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v
+!i122 7
+L0 3 47
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v|
+!s90 -reportprogress|300|-work|CA1|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v|
+!i113 0
+R7
+R0
