@@ -1,23 +1,16 @@
-{E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v}
-Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module maze_memory
-
-Top level modules:
-	maze_memory
-
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v}
+{E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/intelligent_rat.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 -- Compiling module intelligent_rat
 
 Top level modules:
 	intelligent_rat
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/maze_memory.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module datapath
+-- Compiling module maze_memory
 
 Top level modules:
-	datapath
+	maze_memory
 
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/data_tb.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/data_tb.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
@@ -26,19 +19,19 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	data_tb
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/datapath.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module top_tb
+-- Compiling module datapath
 
 Top level modules:
-	top_tb
+	datapath
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module top_module
+-- Compiling module controller
 
 Top level modules:
-	top_module
+	controller
 
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/rat_tb.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/rat_tb.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
@@ -47,11 +40,18 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	rat_tb
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/controler.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_module.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module controller
+-- Compiling module top_module
 
 Top level modules:
-	controller
+	top_module
+
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v} {1 {vlog -work CA1 -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA1/top_tb.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module top_tb
+
+Top level modules:
+	top_tb
 
 } {} {}}
