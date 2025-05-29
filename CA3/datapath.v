@@ -126,6 +126,6 @@ module datapath (
 
     assign opcode = IR_out[7:5];
     assign address = {3'b000, IR_out[4:0]};
-    assign PC_en = PC_wr | (PC_wr_con & (~stack_out));
+    assign PC_en = PC_wr | (PC_wr_con & (~|stack_out));
 
 endmodule

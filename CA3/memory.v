@@ -12,11 +12,14 @@ module memory (
         $readmemb("mem_data.txt", mem);
     end
 
+    always @(addr) begin
+        data_out = mem[addr];
+    end
+
     always @(posedge clk) begin
         if (mem_wr) begin
             mem[addr] <= data_in;
         end
-        data_out <= mem[addr];
     end
 
 endmodule

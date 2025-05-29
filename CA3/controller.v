@@ -103,10 +103,12 @@ module controller (
                 ALU_op = 3'b011;
                 ALU_src_a = 1'b1;
                 ALU_src_b = 1'b1;
+                case (opcode)
+                    3'b000, 3'b001, 3'b010, 3'b011: pop = 1'b1;
+                endcase
             end
 
             `R_TYPE: begin
-                pop = 1'b1;
                 en_b = 1'b1;
             end
 
@@ -128,6 +130,7 @@ module controller (
             `NOT: begin
                 push_sel = 1'b1;
                 push = 1'b1;
+                ALU_op = 3'b001;
             end
 
             `PUSH: begin

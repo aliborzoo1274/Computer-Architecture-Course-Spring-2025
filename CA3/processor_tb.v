@@ -19,7 +19,7 @@ module processor_tb;
         #20;
         rst = 0;
 
-        #2000;
+        #350;
 
         $display("Final sum at memory[30] = %d (binary: %b)", 
             cpu.dp.mem.mem[30], cpu.dp.mem.mem[30]);
