@@ -5,12 +5,12 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	datapath
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module controller
+-- Compiling module processor
 
 Top level modules:
-	controller
+	processor
 
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/mux2to1.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/mux2to1.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
@@ -19,26 +19,12 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	mux2to1
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module processor
+-- Compiling module controller
 
 Top level modules:
-	processor
-
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v}
-Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module register
-
-Top level modules:
-	register
-
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v}
-Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module memory
-
-Top level modules:
-	memory
+	controller
 
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor_tb.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor_tb.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
@@ -47,12 +33,19 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	processor_tb
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module stack
+-- Compiling module memory
 
 Top level modules:
-	stack
+	memory
+
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module register
+
+Top level modules:
+	register
 
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/alu.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/alu.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
@@ -60,5 +53,12 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 
 Top level modules:
 	alu
+
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module stack
+
+Top level modules:
+	stack
 
 } {} {}}
