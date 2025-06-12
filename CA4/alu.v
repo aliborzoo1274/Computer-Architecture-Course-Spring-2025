@@ -4,7 +4,7 @@
 `define OR 3'b011
 `define SLT 3'b101
 
-module alu(
+module ALU (
     input [31:0] a,
     input [31:0] b,
     input [2:0] sel,

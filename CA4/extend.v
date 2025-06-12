@@ -1,4 +1,4 @@
-module extend(
+module extend (
     input [31:7] instr,
     input [2:0] ImmSrc,
     output [31:0] out

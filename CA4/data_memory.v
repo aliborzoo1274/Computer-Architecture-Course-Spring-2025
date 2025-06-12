@@ -1,4 +1,4 @@
-module data_memory(
+module data_memory (
     input clk,
     input rst,
     input [31:0] A,

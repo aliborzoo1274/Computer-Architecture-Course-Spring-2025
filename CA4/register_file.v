@@ -1,4 +1,4 @@
-module register_file(
+module register_file (
     input clk,
     input rst,
     input [4:0] A1,

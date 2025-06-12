@@ -1,4 +1,4 @@
-module mux4to1(
+module mux4to1 (
     input [31:0] in0,
     input [31:0] in1,
     input [31:0] in2,

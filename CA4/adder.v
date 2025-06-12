@@ -1,10 +1,9 @@
-module adder(
+module adder (
     input [31:0] a,
     input [31:0] b,
-    output [31:0] s,
-    output c
+    output [31:0] s
 );
 
-    assign {c, s} = a + b;
+    assign s = a + b;
 
 endmodule
