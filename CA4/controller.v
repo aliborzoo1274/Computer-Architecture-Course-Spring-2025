@@ -44,6 +44,7 @@ module controller (
                     3'b110: ALUControlD = 3'b011;
                     3'b010: ALUControlD = 3'b101;
                 endcase
+            end
             `LW_OP: begin
                 RegWriteD = 1'b1;
                 ResultSrcD = 2'b01;

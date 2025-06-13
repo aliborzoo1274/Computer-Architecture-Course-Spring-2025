@@ -18,7 +18,7 @@ module datapath (
     input [1:0] ForwardBE,
     output [6:0] op,
     output [2:0] funct3,
-    output funct75
+    output funct75,
     output wire [4:0] Rs1D,
     output wire [4:0] Rs2D,
     output [4:0] Rs1E,
@@ -68,7 +68,6 @@ module datapath (
     wire MemWriteM;
     wire LUIM;
     wire [31:0] WriteDataM;
-    wire [4:0] RdM;
     wire [31:0] ExtImmM;
     wire [31:0] PCPlus4M;
     wire [31:0] ReadDataM;
@@ -76,7 +75,6 @@ module datapath (
     wire [1:0] ResultSrcW;
     wire [31:0] ALUResultW;
     wire [31:0] ReadDataW;
-    wire [4:0] RdW;
     wire [31:0] ExtImmW;
     wire [31:0] PCPlus4W;
 
@@ -124,7 +122,7 @@ module datapath (
         .q(PCD)
     );
 
-    register rd2 (
+    register rd3 (
         .clk(clk),
         .rst(FlushD),
         .en(~StallD),

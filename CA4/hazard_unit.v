@@ -19,7 +19,7 @@ module hazard_unit (
     output reg [1:0] ForwardBE
 );
 
-    wire lwStall;
+    reg lwStall;
 
     always @(posedge rst) begin
         lwStall = 1'b0;
@@ -63,11 +63,11 @@ module hazard_unit (
     end
 
     always @(lwStall, PCSrcE) begin
-        if (PCSrcE == 2'b01 || PCSrcE = 2'b10)
+        if (PCSrcE == 2'b01 || PCSrcE == 2'b10)
             FlushD = 1'b1;
         else
             FlushD = 1'b0;
-        if (lwStall = 1'b1 || PCSrcE == 2'b01 || PCSrcE = 2'b10)
+        if (lwStall == 1'b1 || PCSrcE == 2'b01 || PCSrcE == 2'b10)
             FlushE = 1'b1;
         else
             FlushE = 1'b0;
