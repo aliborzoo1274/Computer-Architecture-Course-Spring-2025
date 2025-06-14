@@ -83,7 +83,6 @@ module processor (
     );
 
     hazard_unit hz (
-        .rst(rst),
         .Rs1D(Rs1D),
         .Rs2D(Rs2D),
         .RdE(RdE),

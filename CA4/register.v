@@ -1,14 +1,17 @@
-module register (
+module register #(
+    parameter WIDTH = 32
+)(
     input wire clk,
     input wire rst,
+    input wire clr,
     input wire en,
-    input wire [31:0] d,
-    output reg [31:0] q
+    input wire [WIDTH-1:0] d,
+    output reg [WIDTH-1:0] q
 );
 
     always @(posedge clk, posedge rst) begin
-        if (rst) begin
-            q <= 32'b0;
+        if (rst || clr) begin
+            q <= {WIDTH{1'b0}};
         end
         else if (en) begin
             q <= d;

@@ -1,5 +1,4 @@
 module hazard_unit (
-    input rst,
     input [4:0] Rs1D,
     input [4:0] Rs2D,
     input [4:0] RdE,
@@ -20,16 +19,6 @@ module hazard_unit (
 );
 
     reg lwStall;
-
-    always @(posedge rst) begin
-        lwStall = 1'b0;
-        StallF = 1'b0;
-        StallD = 1'b0;
-        FlushD = 1'b1;
-        FlushE = 1'b1;
-        ForwardAE = 2'b00;
-        ForwardBE = 2'b00;
-    end
 
     always @(Rs1E, RdM, RdW, RegWriteM, RegWriteW) begin
         if (((Rs1E == RdM) && RegWriteM) && Rs1E != 5'b00000)

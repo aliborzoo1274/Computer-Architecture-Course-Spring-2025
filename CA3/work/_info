@@ -28,8 +28,9 @@ R2
 R3
 n@_opt1
 R4
+R0
 valu
-Z5 !s110 1748504018
+Z5 !s110 1749881196
 !i10b 1
 !s100 OYPVJeITRB`^J3JI5zMa62
 Z6 !s11b Dg1SIo80bB@j0V0VzS_@n1
@@ -38,18 +39,18 @@ Z7 dE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3
 w1748506108
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/alu.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/alu.v
-!i122 233
+!i122 242
 L0 1 17
 Z8 VDg1SIo80bB@j0V0VzS_@n1
 Z9 OL;L;2020.4;71
 r1
 !s85 0
 31
-Z10 !s108 1748504018.000000
+!s108 1749881195.000000
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/alu.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/alu.v|
 !i113 0
-Z11 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
 R3
 vcontroller
 R5
@@ -61,21 +62,21 @@ R7
 w1748504014
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v
-!i122 234
+!i122 243
 L0 13 149
 R8
 R9
 r1
 !s85 0
 31
-R10
+Z11 !s108 1749881196.000000
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/controller.v|
 !i113 0
-R11
+R10
 R3
 vdatapath
-Z12 !s110 1748504019
+R5
 !i10b 1
 !s100 183@2^Q7<TOa1^7O:4:gG1
 R6
@@ -84,21 +85,21 @@ R7
 w1748507777
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/datapath.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/datapath.v
-!i122 235
+!i122 244
 L0 1 131
 R8
 R9
 r1
 !s85 0
 31
-R10
+R11
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/datapath.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/datapath.v|
 !i113 0
-R11
+R10
 R3
 vmemory
-R12
+R5
 !i10b 1
 !s100 OTO5`3Ka2BSlGFbT]09lG0
 R6
@@ -107,21 +108,21 @@ R7
 w1748498746
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v
-!i122 236
+!i122 245
 L0 1 25
 R8
 R9
 r1
 !s85 0
 31
-Z13 !s108 1748504019.000000
+R11
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/memory.v|
 !i113 0
-R11
+R10
 R3
 vmux2to1
-R12
+R5
 !i10b 1
 !s100 ;_41bnk3R61DWHC[ANIaX3
 R6
@@ -130,21 +131,21 @@ R7
 w1748374147
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/mux2to1.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/mux2to1.v
-!i122 237
+!i122 246
 L0 1 10
 R8
 R9
 r1
 !s85 0
 31
-R13
+R11
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/mux2to1.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/mux2to1.v|
 !i113 0
-R11
+R10
 R3
 vprocessor
-R12
+R5
 !i10b 1
 !s100 zUYCF[mlZOE2kZfJ^ln4o3
 R6
@@ -153,21 +154,21 @@ R7
 w1748379282
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v
-!i122 238
+!i122 247
 L0 1 53
 R8
 R9
 r1
 !s85 0
 31
-R13
+R11
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor.v|
 !i113 0
-R11
+R10
 R3
 vprocessor_tb
-R12
+R5
 !i10b 1
 !s100 Q0UUdba<Z0V>Kbnf?ELH=1
 R6
@@ -176,21 +177,21 @@ R7
 w1748506978
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor_tb.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor_tb.v
-!i122 239
+!i122 248
 L0 3 28
 R8
 R9
 r1
 !s85 0
 31
-R13
+R11
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor_tb.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/processor_tb.v|
 !i113 0
-R11
+R10
 R3
 vregister
-R12
+R5
 !i10b 1
 !s100 Dke@50zM2_m[7m]JJA4422
 R6
@@ -199,21 +200,21 @@ R7
 w1748498325
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v
-!i122 240
+!i122 249
 L0 1 18
 R8
 R9
 r1
 !s85 0
 31
-R13
+R11
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/register.v|
 !i113 0
-R11
+R10
 R3
 vstack
-R12
+R5
 !i10b 1
 !s100 IUanVcROKPBJMKo7A9flJ2
 R6
@@ -222,16 +223,16 @@ R7
 w1748496793
 8E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v
 FE:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v
-!i122 241
+!i122 250
 L0 1 32
 R8
 R9
 r1
 !s85 0
 31
-R13
+R11
 !s107 E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA3/stack.v|
 !i113 0
-R11
+R10
 R3

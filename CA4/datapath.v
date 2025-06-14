@@ -90,6 +90,7 @@ module datapath (
     register PC (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(~StallF),
         .d(PCf),
         .q(PCF)
@@ -102,29 +103,32 @@ module datapath (
 
     adder plus4adder (
         .a(PCF),
-        .b(4'b0100),
+        .b(32'd4),
         .s(PCPlus4F)
     );
 
-    register rd1 (
+    register fd1 (
         .clk(clk),
-        .rst(FlushD),
+        .rst(rst),
+        .clr(FlushD),
         .en(~StallD),
         .d(InstrF),
         .q(InstrD)
     );
 
-    register rd2 (
+    register fd2 (
         .clk(clk),
-        .rst(FlushD),
+        .rst(rst),
+        .clr(FlushD),
         .en(~StallD),
         .d(PCF),
         .q(PCD)
     );
 
-    register rd3 (
+    register fd3 (
         .clk(clk),
-        .rst(FlushD),
+        .rst(rst),
+        .clr(FlushD),
         .en(~StallD),
         .d(PCPlus4F),
         .q(PCPlus4D)
@@ -148,65 +152,73 @@ module datapath (
         .out(ExtImmD)
     );
 
-    register de1 (
+    register #(.WIDTH(1)) de1 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(RegWriteD),
         .q(RegWriteE)
     );
 
-    register de2 (
+    register #(.WIDTH(2)) de2 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(ResultSrcD),
         .q(ResultSrcE)
     );
 
-    register de3 (
+    register #(.WIDTH(1)) de3 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(MemWriteD),
         .q(MemWriteE)
     );
 
-    register de4 (
+    register #(.WIDTH(2)) de4 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(JumpD),
         .q(JumpE)
     );
 
-    register de5 (
+    register #(.WIDTH(2)) de5 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(BranchD),
         .q(BranchE)
     );
 
-    register de6 (
+    register #(.WIDTH(3)) de6 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(ALUControlD),
         .q(ALUControlE)
     );
 
-    register de7 (
+    register #(.WIDTH(1)) de7 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(ALUSrcD),
         .q(ALUSrcE)
     );
 
-    register de8 (
+    register  #(.WIDTH(1)) de8 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(LUID),
         .q(LUIE)
@@ -214,7 +226,8 @@ module datapath (
 
     register de9 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(RD1D),
         .q(RD1E)
@@ -222,7 +235,8 @@ module datapath (
 
     register de10 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(RD2D),
         .q(RD2E)
@@ -230,31 +244,35 @@ module datapath (
 
     register de11 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(PCD),
         .q(PCE)
     );
 
-    register de12 (
+    register #(.WIDTH(5)) de12 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(Rs1D),
         .q(Rs1E)
     );
 
-    register de13 (
+    register #(.WIDTH(5)) de13 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(Rs2D),
         .q(Rs2E)
     );
 
-    register de14 (
+    register #(.WIDTH(5)) de14 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(RdD),
         .q(RdE)
@@ -262,7 +280,8 @@ module datapath (
 
     register de15 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(ExtImmD),
         .q(ExtImmE)
@@ -270,7 +289,8 @@ module datapath (
 
     register de16 (
         .clk(clk),
-        .rst(FlushE),
+        .rst(rst),
+        .clr(FlushE),
         .en(1'b1),
         .d(PCPlus4D),
         .q(PCPlus4E)
@@ -322,33 +342,37 @@ module datapath (
         .s(PCTargetE)
     );
 
-    register em1 (
+    register #(.WIDTH(1)) em1 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(RegWriteE),
         .q(RegWriteM)
     );
 
-    register em2 (
+    register #(.WIDTH(2)) em2 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(ResultSrcE),
         .q(ResultSrcM)
     );
 
-    register em3 (
+    register #(.WIDTH(1)) em3 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(MemWriteME),
         .q(MemWriteMM)
     );
 
-    register em4 (
+    register #(.WIDTH(1)) em4 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(LUIE),
         .q(LUIM)
@@ -357,6 +381,7 @@ module datapath (
     register em5 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(ALUResultE),
         .q(ALUResultM)
@@ -365,14 +390,16 @@ module datapath (
     register em6 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(WriteDataE),
         .q(WriteDataM)
     );
 
-    register em7 (
+    register #(.WIDTH(5)) em7 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(RdE),
         .q(RdM)
@@ -381,6 +408,7 @@ module datapath (
     register em8 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(ExtImmE),
         .q(ExtImmM)
@@ -389,6 +417,7 @@ module datapath (
     register em9 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(PCPlus4E),
         .q(PCPlus4M)
@@ -410,17 +439,19 @@ module datapath (
         .out(ForwardingData)
     );
 
-    register mw1 (
+    register #(.WIDTH(1)) mw1 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(RegWriteM),
         .q(RegWriteW)
     );
 
-    register mw2 (
+    register #(.WIDTH(2)) mw2 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(ResultSrcM),
         .q(ResultSrcW)
@@ -429,6 +460,7 @@ module datapath (
     register mw3 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(ALUResultM),
         .q(ALUResultW)
@@ -437,14 +469,16 @@ module datapath (
     register mw4 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(ReadDataM),
         .q(ReadDataW)
     );
 
-    register mw5 (
+    register #(.WIDTH(5)) mw5 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(RdM),
         .q(RdW)
@@ -453,6 +487,7 @@ module datapath (
     register mw6 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(ExtImmM),
         .q(ExtImmW)
@@ -461,6 +496,7 @@ module datapath (
     register mw7 (
         .clk(clk),
         .rst(rst),
+        .clr(1'b0),
         .en(1'b1),
         .d(PCPlus4M),
         .q(PCPlus4W)
