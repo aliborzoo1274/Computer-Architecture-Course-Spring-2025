@@ -1,16 +1,16 @@
-{E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/ALU.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/ALU.v}
-Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module ALU
-
-Top level modules:
-	ALU
-
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/data_memory.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/data_memory.v}
+{E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/data_memory.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/data_memory.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 -- Compiling module data_memory
 
 Top level modules:
 	data_memory
+
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/ALU.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/ALU.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module ALU
+
+Top level modules:
+	ALU
 
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/mux4to1.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/mux4to1.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
@@ -61,6 +61,13 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	adder
 
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/hazard_unit.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/hazard_unit.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module hazard_unit
+
+Top level modules:
+	hazard_unit
+
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/instruction_memory.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/instruction_memory.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 -- Compiling module instruction_memory
@@ -75,12 +82,12 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	register
 
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/processor_tb.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/processor_tb.v}
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/mux2to1.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/mux2to1.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module processor_tb
+-- Compiling module mux2to1
 
 Top level modules:
-	processor_tb
+	mux2to1
 
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/extend.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/extend.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
@@ -88,12 +95,5 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 
 Top level modules:
 	extend
-
-} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/mux2to1.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/mux2to1.v}
-Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
--- Compiling module mux2to1
-
-Top level modules:
-	mux2to1
 
 } {} {}}

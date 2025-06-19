@@ -19,7 +19,7 @@ module processor_tb;
         #20;
         rst = 0;
 
-        #2000;
+        #2700;
         $display("x1: %d | x6: %d | x7: %d | x8: %d | x9: %d | x10: %d | x11: %d",  
             cpu.dp.reg_file.reg_array[1], 
             cpu.dp.reg_file.reg_array[6], 

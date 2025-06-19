@@ -1,11 +1,11 @@
-`define R_TYPE 0110011
-`define LW_OP 0000011
-`define I_TYPE 0010011
-`define JALR_OP 1100111
-`define S_TYPE 0100011
-`define B_TYPE 1100011
-`define J_TYPE 1101111
-`define U_TYPE 0110111
+`define R_TYPE 7'b0110011
+`define LW_OP 7'b0000011
+`define I_TYPE 7'b0010011
+`define JALR_OP 7'b1100111
+`define S_TYPE 7'b0100011
+`define B_TYPE 7'b1100011
+`define J_TYPE 7'b1101111
+`define U_TYPE 7'b0110111
 
 module controller (
     input [6:0] op,
@@ -128,6 +128,17 @@ module controller (
                 ALUSrcD = 1'b0;
                 ImmSrcD = 3'b100;
                 LUID = 1'b1;
+            end
+            default: begin
+                RegWriteD = 1'b1;
+                ResultSrcD = 2'b00;
+                MemWriteD = 1'b0;
+                JumpD = 2'b00;
+                BranchD = 2'b00;
+                ALUControlD = 3'b000;
+                ALUSrcD = 1'b0;
+                ImmSrcD = 3'b000;
+                LUID = 1'b0;
             end
         endcase
     end

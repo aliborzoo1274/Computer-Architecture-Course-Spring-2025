@@ -365,8 +365,8 @@ module datapath (
         .rst(rst),
         .clr(1'b0),
         .en(1'b1),
-        .d(MemWriteME),
-        .q(MemWriteMM)
+        .d(MemWriteE),
+        .q(MemWriteM)
     );
 
     register #(.WIDTH(1)) em4 (
@@ -425,7 +425,6 @@ module datapath (
 
     data_memory data_mem (
         .clk(clk),
-        .rst(rst),
         .A(ALUResultM),
         .WE(MemWriteM),
         .WD(WriteDataM),
