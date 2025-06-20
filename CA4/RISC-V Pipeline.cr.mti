@@ -75,6 +75,13 @@ Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 Top level modules:
 	instruction_memory
 
+} {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/processor_tb.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/processor_tb.v}
+Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+-- Compiling module processor_tb
+
+Top level modules:
+	processor_tb
+
 } {} {}} {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/register.v} {1 {vlog -work work -vopt -stats=none {E:/UT Programming/Computer-Architecture-Course-Spring-2025/CA4/register.v}
 Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
 -- Compiling module register
